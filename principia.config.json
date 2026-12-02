@@ -1,0 +1,16 @@
+{
+  "title": "Kineox",
+  "description": "Cinematic video, native player, showcase and headless playback laboratory.",
+  "project": {
+    "label": "blcklab/kineox",
+    "url": "https://github.com/blcklab/kineox"
+  },
+  "ref": "master",
+  "content": {
+    "root": "."
+  },
+  "entry": "README.md",
+  "playground": {
+    "manifest": ".principia/playground.json"
+  }
+}

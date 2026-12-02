@@ -1,0 +1,9 @@
+{
+  "description": "Mount the real Kineox player with a borrowed controller and local media.",
+  "viewport": {
+    "preset": "responsive",
+    "height": 850
+  },
+  "localAudio": true,
+  "autoRun": true
+}

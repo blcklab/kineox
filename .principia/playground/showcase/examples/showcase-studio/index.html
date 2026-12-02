@@ -1,0 +1,18 @@
+<main class="lab">
+  <header>
+    <div class="kicker">BLCKLAB / KINEOX / 0.1.0-rc.2</div>
+    <h1>Showcase Studio</h1>
+    <p>Mount the real Kineox showcase with a borrowed controller and local media.</p>
+  </header>
+  <div class="controls">
+    <button id="kineox-generate" class="primary">Generate silent sample</button>
+    <label class="file">Or choose a local video<input id="kineox-file" type="file" /></label>
+  </div>
+
+  <div class="controls"><label>Presentation<select id="kineox-presentation"><option>borderless</option><option>minimal</option><option>glass</option><option>browser</option><option>cinematic</option></select></label><label>Controls<select id="kineox-controls"><option>always</option><option>auto</option></select></label></div>
+  <div id="kineox-host" class="native-host"></div>
+  <div class="controls"><button id="kineox-play" class="primary">Play</button><button id="kineox-pause">Pause</button></div>
+  <p>Original silent sample or your local file. Enable local audio to allow blob media. The preview uses a locally authored compact stylesheet; the full official CSS is available in the repository demo.</p>
+  <p id="kineox-status" class="status" aria-live="polite"></p>
+  <footer>Kineox · Public API · Local demonstration</footer>
+</main>

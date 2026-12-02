@@ -1,0 +1,9 @@
+{
+  "description": "Original silent cinematic sample and local video playback through the headless controller.",
+  "viewport": {
+    "preset": "responsive",
+    "height": 950
+  },
+  "localAudio": true,
+  "autoRun": true
+}

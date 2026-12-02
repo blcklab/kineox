@@ -1,0 +1,114 @@
+{
+  "title": "Kineox Playground",
+  "description": "Cinematic video, native player, showcase and headless playback laboratory.",
+  "defaultPlugin": "core",
+  "plugins": [
+    {
+      "id": "core",
+      "label": "Cinematic Studio",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/kineox",
+        "version": "0.1.0-rc.2",
+        "path": "dist/core/index.js"
+      },
+      "examplesRoot": ".principia/playground/core/examples",
+      "examples": [
+        {
+          "id": "cinematic-studio",
+          "label": "Cinematic Studio",
+          "description": "Original silent cinematic sample and local video playback through the headless controller.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 950
+          },
+          "localAudio": true
+        },
+        {
+          "id": "state-inspector",
+          "label": "Playback State Inspector",
+          "description": "Inspect the real playback state, source revision, capabilities and errors as media changes.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 950
+          },
+          "localAudio": true
+        }
+      ],
+      "defaultExample": "cinematic-studio"
+    },
+    {
+      "id": "player",
+      "label": "Native Player",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/kineox",
+        "version": "0.1.0-rc.2",
+        "path": "dist/player/index.js"
+      },
+      "examplesRoot": ".principia/playground/player/examples",
+      "examples": [
+        {
+          "id": "player-studio",
+          "label": "Player Studio",
+          "description": "Mount the real Kineox player with a borrowed controller and local media.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 850
+          },
+          "localAudio": true
+        }
+      ],
+      "imports": [
+        {
+          "id": "core",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "@blcklab/kineox",
+            "version": "0.1.0-rc.2",
+            "path": "dist/core/index.js"
+          }
+        }
+      ],
+      "defaultExample": "player-studio"
+    },
+    {
+      "id": "showcase",
+      "label": "Native Showcase",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/kineox",
+        "version": "0.1.0-rc.2",
+        "path": "dist/showcase/index.js"
+      },
+      "examplesRoot": ".principia/playground/showcase/examples",
+      "examples": [
+        {
+          "id": "showcase-studio",
+          "label": "Showcase Studio",
+          "description": "Mount the real Kineox showcase with a borrowed controller and local media.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 850
+          },
+          "localAudio": true
+        }
+      ],
+      "imports": [
+        {
+          "id": "core",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "@blcklab/kineox",
+            "version": "0.1.0-rc.2",
+            "path": "dist/core/index.js"
+          }
+        }
+      ],
+      "defaultExample": "showcase-studio"
+    }
+  ]
+}

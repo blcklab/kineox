@@ -1,0 +1,9 @@
+{
+  "description": "Inspect the real playback state, source revision, capabilities and errors as media changes.",
+  "viewport": {
+    "preset": "responsive",
+    "height": 950
+  },
+  "localAudio": true,
+  "autoRun": true
+}

@@ -1,0 +1,20 @@
+<main class="lab">
+  <header>
+    <div class="kicker">BLCKLAB / KINEOX / 0.1.0-rc.2</div>
+    <h1>Cinematic Studio</h1>
+    <p>Original silent cinematic sample and local video playback through the headless controller.</p>
+  </header>
+  <div class="controls">
+    <button id="kineox-generate" class="primary">Generate silent sample</button>
+    <label class="file">Or choose a local video<input id="kineox-file" type="file" /></label>
+  </div>
+
+  <div class="stage" id="kineox-stage"></div>
+  <div class="controls"><button id="kineox-play" class="primary">Play</button><button id="kineox-pause">Pause</button><button id="kineox-mute">Mute / unmute</button><label>Speed<select id="kineox-speed"><option>0.5</option><option selected>1</option><option>1.5</option><option>2</option></select></label><label>Volume<input id="kineox-volume" type="range" min="0" max="100" value="100" /></label></div>
+  <label>Timeline<input id="kineox-seek" type="range" min="0" max="1000" value="0" disabled /></label>
+  <div class="metrics"><div class="metric"><small>Status</small><strong id="kineox-state">Idle</strong></div><div class="metric"><small>Position</small><strong id="kineox-time">0:00</strong></div><div class="metric"><small>Duration</small><strong id="kineox-duration">—</strong></div></div>
+  <details ><summary>Controller snapshot</summary><pre id="kineox-snapshot"></pre></details>
+  <p>Enable local audio in Principia to allow local blob media. The generated sample is silent; no video is fetched or uploaded.</p>
+  <p id="kineox-status" class="status" aria-live="polite"></p>
+  <footer>Kineox · Public API · Local demonstration</footer>
+</main>
